@@ -1,0 +1,290 @@
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c09e5d",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#1d1a15",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .frosted-glass {
+            backdrop-filter: blur(10px);
+            background-color: rgba(248, 247, 246, 0.8);
+        }
+
+        select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23c09e5d' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 0.5rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light text-slate-900 font-display">
+    <!-- Fixed Header -->
+    <header class="fixed top-0 w-full z-50 frosted-glass border-b border-primary/10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="text-primary size-8">
+                    <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path clip-rule="evenodd"
+                            d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                            fill="currentColor" fill-rule="evenodd"></path>
+                    </svg>
+                </div>
+                <h2 class="text-slate-900 text-2xl font-black leading-tight tracking-tighter">LUME</h2>
+            </div>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-slate-600 hover:text-primary text-sm font-medium transition-colors"
+                    href="menu.html">Menu</a>
+                <a class="text-slate-600 hover:text-primary text-sm font-medium transition-colors"
+                    href="#">Experiência</a>
+                <a class="text-slate-600 hover:text-primary text-sm font-medium transition-colors"
+                    href="menu.html">Vinhos</a>
+                <a class="text-slate-600 hover:text-primary text-sm font-medium transition-colors" href="#">Contato</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <a href="reservas.html"
+                    class="hidden sm:flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-11 px-6 bg-primary text-white text-sm font-bold transition-transform active:scale-95 shadow-lg shadow-primary/20">
+                    Reservar Mesa
+                </a>
+            </div>
+        </div>
+    </header>
+    <main class="min-h-screen pt-20 flex flex-col lg:flex-row">
+        <!-- Left Side: Visual -->
+        <div class="hidden lg:block lg:w-1/2 relative overflow-hidden h-[calc(100vh-80px)]">
+            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-[10000ms] hover:scale-110"
+                data-alt="Elegant dining table set for two with fine china and candles"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCmK1WFb9YTl2vkuTf3dgOO6zS3fnfPEXr90Pb-m6snQtz3aSW5ghD5gj44kbPlKMc1DciNxc9-46YM7Hsv1P5WcBdLMtFIXmtLK4znVsulnBVNXMaHW3cqdVJStXbg0YycYUQrRogZEL4-2U1f1sRNa1mo4fCuUWzcJRUoCYzsOm5bW_RDoFD5G9FlP8qn-EnYxpqRPZNbfb4acsPkvj_H0d7Nnp6T4qrnDXWUp7ouCPGzlda4efXX2YWZqRaR7CC-QJpj4o6k350');">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-r from-transparent to-background-light/20"></div>
+            <div class="absolute bottom-12 left-12 max-w-md">
+                <p class="text-white text-xs font-bold tracking-[0.3em] uppercase mb-2 drop-shadow-md">Gastronomia
+                    Contemporânea</p>
+                <h3 class="text-white text-4xl font-light italic leading-tight drop-shadow-md">Uma jornada sensorial
+                    através dos sabores do Brasil.</h3>
+            </div>
+        </div>
+        <!-- Right Side: Form -->
+        <div class="w-full lg:w-1/2 flex flex-col items-center justify-center p-8 lg:p-20 overflow-y-auto">
+            <div class="max-w-xl w-full">
+                <div class="mb-10 text-center lg:text-left">
+                    <span class="text-primary text-sm font-bold tracking-[0.2em] uppercase block mb-3">EXPERIÊNCIA
+                        LUME</span>
+                    <h1 class="text-slate-900 text-4xl lg:text-5xl font-black leading-tight tracking-tight">
+                        Sua Mesa o Aguarda
+                    </h1>
+                </div>
+                <form id="reservaForm" class="space-y-6">
+                    <!-- Reservation Details Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex flex-col gap-2">
+                            <label class="text-slate-700 text-sm font-semibold flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary text-lg">calendar_today</span> Data
+                            </label>
+                            <input id="dataField" required
+                                class="w-full rounded-lg border-primary/20 bg-white focus:border-primary focus:ring-primary/20 h-12 px-4 text-slate-800"
+                                type="date" />
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-slate-700 text-sm font-semibold flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary text-lg">schedule</span> Horário
+                            </label>
+                            <select id="horarioField" required
+                                class="w-full rounded-lg border-primary/20 bg-white focus:border-primary focus:ring-primary/20 h-12 px-4 text-slate-800">
+                                <option value="">Selecione</option>
+                                <option>19:00</option>
+                                <option>19:30</option>
+                                <option>20:00</option>
+                                <option>20:30</option>
+                                <option>21:00</option>
+                                <option>21:30</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label class="text-slate-700 text-sm font-semibold flex items-center gap-2">
+                            <span class="material-symbols-outlined text-primary text-lg">groups</span> Número de
+                            Convidados
+                        </label>
+                        <select id="convidadosField" required
+                            class="w-full rounded-lg border-primary/20 bg-white focus:border-primary focus:ring-primary/20 h-12 px-4 text-slate-800">
+                            <option>1 Pessoa</option>
+                            <option selected="">2 Pessoas</option>
+                            <option>3 Pessoas</option>
+                            <option>4 Pessoas</option>
+                            <option>5+ Pessoas (Contato por telefone)</option>
+                        </select>
+                    </div>
+                    <!-- Personal Info Grid -->
+                    <div class="space-y-4 pt-4 border-t border-primary/10">
+                        <div class="flex flex-col gap-2">
+                            <label class="text-slate-700 text-sm font-semibold">Nome Completo</label>
+                            <input id="nomeField" required
+                                class="w-full rounded-lg border-primary/20 bg-white focus:border-primary focus:ring-primary/20 h-12 px-4 text-slate-800"
+                                placeholder="Como devemos lhe chamar?" type="text" />
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="flex flex-col gap-2">
+                                <label class="text-slate-700 text-sm font-semibold">E-mail</label>
+                                <input required
+                                    class="w-full rounded-lg border-primary/20 bg-white focus:border-primary focus:ring-primary/20 h-12 px-4 text-slate-800"
+                                    placeholder="seu@email.com" type="email" />
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-slate-700 text-sm font-semibold">Telefone</label>
+                                <input required
+                                    class="w-full rounded-lg border-primary/20 bg-white focus:border-primary focus:ring-primary/20 h-12 px-4 text-slate-800"
+                                    placeholder="(00) 00000-0000" type="tel" />
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-slate-700 text-sm font-semibold">Solicitações Especiais</label>
+                            <textarea
+                                class="w-full rounded-lg border-primary/20 bg-white focus:border-primary focus:ring-primary/20 p-4 text-slate-800 resize-none"
+                                placeholder="Aniversário, alergias ou preferências de mesa..." rows="3"></textarea>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full bg-primary hover:bg-primary/90 text-white font-bold h-14 rounded-lg transition-all shadow-xl shadow-primary/30 mt-4 flex items-center justify-center gap-2"
+                        type="submit">
+                        Confirmar Reserva
+                    </button>
+                    <p class="text-slate-400 text-[11px] text-center uppercase tracking-widest mt-4">
+                        Ao confirmar, você concorda com nossas políticas de reserva.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-background-dark text-slate-100 py-16 px-6 lg:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-24">
+            <div class="space-y-6">
+                <div class="flex items-center gap-3">
+                    <div class="text-primary size-6">
+                        <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd"
+                                d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                                fill="currentColor" fill-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h2 class="text-xl font-black tracking-tighter">LUME</h2>
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed max-w-xs">
+                    Culinária contemporânea inspirada na luz e na alma brasileira. Uma experiência gastronômica
+                    autêntica e sofisticada.
+                </p>
+            </div>
+            <div class="space-y-4">
+                <h4 class="text-primary text-xs font-bold uppercase tracking-widest">Localização</h4>
+                <div class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-primary text-xl">location_on</span>
+                    <p class="text-slate-300 text-sm">R. dos Bandeirantes, 66 - Cambuí<br />Campinas - SP, 13024-010</p>
+                </div>
+                <div class="pt-4">
+                    <a href="https://maps.google.com/?q=R.+dos+Bandeirantes,+66+-+Cambuí,+Campinas+-+SP,+13024-010"
+                        target="_blank" rel="noopener noreferrer"
+                        class="block h-32 w-full rounded-lg overflow-hidden grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all duration-500">
+                        <img class="w-full h-full object-cover" data-alt="Minimalist map view of the city location"
+                            data-location="São Paulo"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVrKGpqbxOWBRaZD9jTsAqaYJCu25RTaVEa0Fu73Z-KGePZ-iE35rhalNqwq9C0sEWmh5gthUTcoyqN4dK1BdytSzXabe5KZFSRZKRolEYPeJYHmpQcjtZFNnoBqiaqdlwLQxW2NQvR6RLyYDvwo_40cSR-IjjWvobzRYwURLUhqLOIW_BJZdAAlyixSzUBJUD1dlMee-XyTyhi_i_a-VmtU-LFyAl-J5f_c1GUhTJS6NG6ur5fBDd9fQZKnW4VaV3-6WkrxGpYh4" />
+                    </a>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <h4 class="text-primary text-xs font-bold uppercase tracking-widest">Contato</h4>
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl">call</span>
+                        <p class="text-slate-300 text-sm">(19) 3579-5125</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-xl">mail</span>
+                        <p class="text-slate-300 text-sm">Reservas@lumerestaurante.com.br</p>
+                    </div>
+                </div>
+                <div class="pt-6">
+                    <h4 class="text-primary text-xs font-bold uppercase tracking-widest mb-3">Horários</h4>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li>Terça a Quinta: 12h–15h / 19h–22h</li>
+                        <li>Sexta e Sábado: 12h–15h / 19h–23h</li>
+                        <li>Domingo: 12h–15h30</li>
+                        <li class="pt-1 text-xs text-slate-500 italic">Almoço Exec.: 3ª a 6ª, 12h-15h</li>
+                    </ul>
+                </div>
+                <div class="pt-6 flex gap-4 text-sm">
+                    <a class="hover:text-primary transition-colors text-slate-400"
+                        href="https://www.instagram.com/lume_restaurante/" target="_blank">Instagram</a>
+                    <a class="hover:text-primary transition-colors text-slate-400"
+                        href="https://www.facebook.com/lumerestaurante/" target="_blank">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto mt-16 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-[10px] uppercase tracking-[0.2em]">
+            <p>LUME 2026</p>
+            <div class="flex gap-8">
+                <a class="hover:text-primary transition-colors" href="#">Privacidade</a>
+                <a class="hover:text-primary transition-colors" href="#">Termos</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.getElementById('reservaForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const dataVal = document.getElementById('dataField').value;
+            const horario = document.getElementById('horarioField').value;
+            const convidados = document.getElementById('convidadosField').value.toLowerCase();
+            const nome = document.getElementById('nomeField').value;
+
+            if (dataVal && horario && convidados && nome) {
+                // Formata a data de YYYY-MM-DD para DD/MM
+                const parts = dataVal.split('-');
+                const dataFormatada = parts.length === 3 ? `${parts[2]}/${parts[1]}` : dataVal;
+
+                // Obtém o primeiro nome
+                const primeiroNome = nome.trim().split(' ')[0];
+
+                const mensagem = `Olá, gostaria de reservar uma mesa para ${convidados} no dia ${dataFormatada} às ${horario} em nome de ${primeiroNome}.`;
+                const url = `https://wa.me/551935795125?text=${encodeURIComponent(mensagem)}`;
+
+                window.open(url, '_blank');
+            }
+        });
+    </script>
+</body>
+
+</html>

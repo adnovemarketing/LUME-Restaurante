@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>LUME Restaurant Menu - Light Mode</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c09e5d",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#1d1a15",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+    <!-- Header: Fixed Frosted Glass -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-background-light/80 backdrop-blur-md border-b border-primary/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="text-primary">
+                    <span class="material-symbols-outlined text-3xl">restaurant</span>
+                </div>
+                <h2 class="text-2xl font-black tracking-tighter">LUME</h2>
+            </div>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-semibold tracking-wide uppercase hover:text-primary transition-colors border-b-2 border-primary"
+                    href="menu.html">Menu</a>
+                <a class="text-sm font-semibold tracking-wide uppercase hover:text-primary transition-colors border-b-2 border-transparent"
+                    href="sobre.html">Sobre</a>
+                <a class="text-sm font-semibold tracking-wide uppercase hover:text-primary transition-colors border-b-2 border-transparent"
+                    href="atmosfera.html">Atmosfera</a>
+                <a class="text-sm font-semibold tracking-wide uppercase hover:text-primary transition-colors border-b-2 border-transparent"
+                    href="reservas.html">Reservas</a>
+            </nav>
+            <a href="reservas.html"
+                class="inline-block text-center bg-primary text-background-dark px-6 py-2.5 rounded-lg font-bold text-sm uppercase tracking-wider hover:brightness-110 transition-all shadow-lg shadow-primary/20">
+                Reservar Mesa
+            </a>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="pt-20">
+        <div class="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 bg-black/60 z-10"></div>
+            <div class="absolute inset-0 bg-cover bg-center"
+                data-alt="Sophisticated dimly lit luxury restaurant interior"
+                style="background-image: url('assets/menu-hero.jpg')">
+            </div>
+            <div class="relative z-20 text-center px-4 max-w-3xl">
+                <h1 class="text-white text-6xl md:text-8xl font-black tracking-tighter mb-6">
+                    O Cardápio
+                </h1>
+                <p class="text-white/90 text-lg md:text-xl font-light tracking-wide max-w-xl mx-auto">
+                    Uma viagem sensorial pelos sabores e texturas do Brasil contemporâneo.
+                </p>
+                <div class="mt-10">
+                    <span
+                        class="material-symbols-outlined text-white animate-bounce text-3xl">keyboard_double_arrow_down</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Sticky Navigation Filters -->
+    <nav class="sticky top-20 z-40 bg-background-light/95 border-b border-primary/10 py-4 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 overflow-x-auto">
+            <div class="flex items-center justify-center gap-4 min-w-max">
+                <a href="#entradas"
+                    class="px-6 py-2 bg-primary text-background-dark rounded-full font-bold text-sm tracking-wide shadow-md">Entradas</a>
+                <a href="#principais"
+                    class="px-6 py-2 hover:bg-primary/10 text-slate-700 font-semibold text-sm tracking-wide rounded-full transition-colors">Principais</a>
+                <a href="#sobremesas"
+                    class="px-6 py-2 hover:bg-primary/10 text-slate-700 font-semibold text-sm tracking-wide rounded-full transition-colors">Sobremesas</a>
+                <a href="#vinhos"
+                    class="px-6 py-2 hover:bg-primary/10 text-slate-700 font-semibold text-sm tracking-wide rounded-full transition-colors">Vinhos</a>
+            </div>
+        </div>
+    </nav>
+    <main class="max-w-7xl mx-auto px-6 py-16">
+        <!-- Entradas Section -->
+        <div id="entradas" class="mb-24 scroll-mt-28">
+            <div class="flex items-center gap-4 mb-10">
+                <h3 class="text-3xl font-black tracking-tight">Entradas</h3>
+                <div class="h-px flex-1 bg-primary/20"></div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Horizontal Card 1 -->
+                <div
+                    class="flex gap-6 p-4 rounded-xl bg-white border border-primary/5 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-32 h-32 shrink-0 overflow-hidden rounded-xl">
+                        <img alt="Dadinhos de tapioca" class="w-full h-full object-cover"
+                            data-alt="Traditional Brazilian tapioca cubes with jam"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjAPPd3TXNDgZgoRILpjxMwe2uiDkijBCzOjw00U5c4l2ggluYneyU47c0wmxHgOZWt-ZTUa0Zg_bif4vQr1Rcbqbl1TmMuNWhfC0mgXe-R3dpzP1sqT9cmpxiteWbo9Ky6Yx-UI6UepMuwehbBWYMOsdyEvgwqAP4qRuEsV46kf8cRbOz1Z7VN_KNhs1jPnxRalYmsSoMn3dcYx83UyToJVIWhOLphNqxtuVWYYWgt8Mak-IDKyG3Avb6woLpBQkFHJU7YkOgLT8" />
+                    </div>
+                    <div class="flex flex-col justify-center flex-1">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-xl font-bold">Dadinhos de Tapioca</h4>
+                            <span class="text-primary font-bold">R$ 42</span>
+                        </div>
+                        <p class="text-slate-500 font-light text-sm leading-relaxed mb-3">
+                            Tapioca crocante com queijo coalho artesanal e geleia de pimenta defumada da casa.
+                        </p>
+                        <button
+                            class="text-xs font-bold uppercase tracking-widest text-primary hover:underline w-fit">Ver
+                            detalhes</button>
+                    </div>
+                </div>
+                <!-- Horizontal Card 2 -->
+                <div
+                    class="flex gap-6 p-4 rounded-xl bg-white border border-primary/5 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-32 h-32 shrink-0 overflow-hidden rounded-xl">
+                        <img alt="Ceviche Tropical" class="w-full h-full object-cover"
+                            data-alt="Fresh fish ceviche with tropical fruit"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfuQDPTc2kfikuWLxO4_h8mzZs5AatPwxr_iOgTxEV9s-Xbp8QBrfsp2vET_1mJM5fwzAZu4Nq1sG3OANfylUNm3QkK-XXBQGCKbTxyxw_vQ4uPO5lJKzO3dq_GS2uNujzRnOCaZetmoiTheqjhzIneyd9TaYBNlv9eLRuHy2Q3E2SMfJfheGZqG9P3uoBiTWV4qDK9Llnf89i-CO549jfDLrhSth0JcSRocLZ_lipC80e2KKa-3DQPU_kewtP4NHPufb1gjRoqQs" />
+                    </div>
+                    <div class="flex flex-col justify-center flex-1">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-xl font-bold">Ceviche Tropical</h4>
+                            <span class="text-primary font-bold">R$ 58</span>
+                        </div>
+                        <p class="text-slate-500 font-light text-sm leading-relaxed mb-3">
+                            Peixe branco do dia marinado no limão cravo, manga, cebola roxa e leite de tigre.
+                        </p>
+                        <button
+                            class="text-xs font-bold uppercase tracking-widest text-primary hover:underline w-fit">Ver
+                            detalhes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Principais Section -->
+        <div id="principais" class="mb-24 scroll-mt-28">
+            <div class="flex items-center gap-4 mb-10">
+                <h3 class="text-3xl font-black tracking-tight">Principais</h3>
+                <div class="h-px flex-1 bg-primary/20"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Vertical Card 1 -->
+                <div class="group flex flex-col">
+                    <div class="aspect-video overflow-hidden rounded-xl mb-6 shadow-lg">
+                        <img alt="Moqueca de Frutos do Mar"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            data-alt="Brazilian seafood stew in a clay pot"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrW8_mTA8yGNdsr5CdYY8FOcBR0cUXdZ2XqBm2BK1SpjtrXsrq_QthFNuPtrtmTTasPup2O0pS7l3wJfwgMXDiyWTfNoN5B4fXV6u_fx0XUUztsNdYqG2UOoYb-pBdW2eN-qldwxehzwvi7xdBgRa79oGq85bOuvr6e881ON65Xg3aJNMxkhMS_euUD9PsRcHsFjM5mh6442euKU_WPpQHrkP-N3vesv2crcAOynsG9D5EbgAOaJObgA-uXo6URnunv4Cno5ULb7k" />
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="text-2xl font-bold">Moqueca LUME</h4>
+                        <span class="text-primary font-black text-lg">R$ 145</span>
+                    </div>
+                    <p class="text-slate-500 font-light leading-relaxed mb-6">
+                        Mix de frutos do mar com leite de coco artesanal, azeite de dendê e farofa de castanha do Pará.
+                    </p>
+                </div>
+                <!-- Vertical Card 2 -->
+                <div class="group flex flex-col">
+                    <div class="aspect-video overflow-hidden rounded-xl mb-6 shadow-lg">
+                        <img alt="Picanha Nobre"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            data-alt="Grilled prime beef steak with side dishes" src="assets/picanha_maturada.png" />
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="text-2xl font-bold">Picanha Maturada</h4>
+                        <span class="text-primary font-black text-lg">R$ 118</span>
+                    </div>
+                    <p class="text-slate-500 font-light leading-relaxed mb-6">
+                        Corte premium grelhado na brasa, servido com arroz biro-biro e mousseline de mandioquinha.
+                    </p>
+                </div>
+                <!-- Vertical Card 3 -->
+                <div class="group flex flex-col">
+                    <div class="aspect-video overflow-hidden rounded-xl mb-6 shadow-lg">
+                        <img alt="Risoto de Cogumelos"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            data-alt="Creamy mushroom risotto with herbs" src="assets/risoto_da_selva.png" />
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="text-2xl font-bold">Risoto da Selva</h4>
+                        <span class="text-primary font-black text-lg">R$ 89</span>
+                    </div>
+                    <p class="text-slate-500 font-light leading-relaxed mb-6">
+                        Risoto cremoso de cogumelos nativos, finalizado com tucupi e óleo de manjericão.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!-- Sobremesas Section -->
+        <div class="mb-24 scroll-mt-28" id="sobremesas">
+            <div class="flex items-center gap-4 mb-10">
+                <h3 class="text-3xl font-black tracking-tight">Sobremesas</h3>
+                <div class="h-px flex-1 bg-primary/20"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Vertical Card 1 -->
+                <div class="group flex flex-col">
+                    <div class="aspect-video overflow-hidden rounded-xl mb-6 shadow-lg">
+                        <img alt="Pudim Lume"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="assets/pudim_lume.png" />
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="text-2xl font-bold">Pudim Da Casa</h4>
+                        <span class="text-primary font-black text-lg">R$ 38</span>
+                    </div>
+                    <p class="text-slate-500 font-light leading-relaxed mb-6">
+                        Tradicional pudim de leite intensamente cremoso, servido com calda rica de caramelo e flor de
+                        sal.
+                    </p>
+                </div>
+                <!-- Vertical Card 2 -->
+                <div class="group flex flex-col">
+                    <div class="aspect-video overflow-hidden rounded-xl mb-6 shadow-lg">
+                        <img alt="Torta Limão"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="assets/torta_limao.png" />
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="text-2xl font-bold">Torta Desconstruída</h4>
+                        <span class="text-primary font-black text-lg">R$ 42</span>
+                    </div>
+                    <p class="text-slate-500 font-light leading-relaxed mb-6">
+                        Torta de limão desconstruída com merengue tostado, crumble na manteiga e raspas refrescantes.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!-- Vinhos Section -->
+        <div class="mb-24 scroll-mt-28" id="vinhos">
+            <div class="flex items-center gap-4 mb-10">
+                <h3 class="text-3xl font-black tracking-tight">Vinhos</h3>
+                <div class="h-px flex-1 bg-primary/20"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Vertical Card 1 -->
+                <div class="group flex flex-col">
+                    <div class="aspect-video overflow-hidden rounded-xl mb-6 shadow-lg">
+                        <img alt="Vinho Tinto"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="assets/vinho_tinto.png" />
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="text-2xl font-bold">LUME Reserva Tinto</h4>
+                        <span class="text-primary font-black text-lg">R$ 290</span>
+                    </div>
+                    <p class="text-slate-500 font-light leading-relaxed mb-6">
+                        Vinho tinto encorpado de excepcional safra, notas de frutas vermelhas escuras, especiarias e
+                        carvalho francês.
+                    </p>
+                </div>
+                <!-- Vertical Card 2 -->
+                <div class="group flex flex-col">
+                    <div class="aspect-video overflow-hidden rounded-xl mb-6 shadow-lg">
+                        <img alt="Vinho Branco"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="assets/vinho_branco.png" />
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h4 class="text-2xl font-bold">LUME Branco</h4>
+                        <span class="text-primary font-black text-lg">R$ 250</span>
+                    </div>
+                    <p class="text-slate-500 font-light leading-relaxed mb-6">
+                        Vinho branco fresco e mineral com toques cítricos sutis e aroma floral delicado, ideal para
+                        mariscos e risotos.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-background-dark text-slate-400 py-20">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-16">
+            <!-- Location & Contact -->
+            <div
+                class="bg-primary p-8 md:p-10 rounded-2xl text-background-dark flex flex-col justify-between shadow-xl h-full">
+                <div>
+                    <h2 class="text-3xl font-black tracking-tighter text-white uppercase mb-10">LUME</h2>
+                </div>
+                <div class="space-y-8 font-bold text-sm tracking-widest uppercase">
+                    <p class="leading-relaxed">
+                        R. DOS BANDEIRANTES, 66 - CAMBUÍ<br />
+                        CAMPINAS - SP, 13024-010
+                    </p>
+                    <p>(19) 3579-5125</p>
+                    <p class="break-all">RESERVAS@LUMERESTAURANTE.COM.BR</p>
+                </div>
+            </div>
+            <!-- Operating Hours -->
+            <div class="space-y-8">
+                <h4 class="text-white text-lg font-bold tracking-widest uppercase">Horários</h4>
+                <div class="space-y-3 text-sm">
+                    <div class="flex justify-between border-b border-white/10 pb-2">
+                        <span>Terça a Quinta</span>
+                        <span class="text-white">12h – 15h / 19h – 22h</span>
+                    </div>
+                    <div class="flex justify-between border-b border-white/10 pb-2">
+                        <span>Sexta e Sábado</span>
+                        <span class="text-white">12h – 15h / 19h – 23h</span>
+                    </div>
+                    <div class="flex justify-between border-b border-white/10 pb-2">
+                        <span>Domingo</span>
+                        <span class="text-white">12h – 15h30</span>
+                    </div>
+                    <div class="pt-2 text-xs italic text-slate-500">
+                        Almoço Executivo: Terça a sexta, das 12h às 15h.
+                    </div>
+                </div>
+                <div class="pt-4 flex gap-6 text-sm font-medium">
+                    <a class="hover:text-primary transition-colors text-slate-400"
+                        href="https://www.instagram.com/lume_restaurante/" target="_blank">Instagram</a>
+                    <a class="hover:text-primary transition-colors text-slate-400"
+                        href="https://www.facebook.com/lumerestaurante/" target="_blank">Facebook</a>
+                </div>
+            </div>
+            <!-- Map Placeholder -->
+            <a href="https://maps.google.com/?q=R.+dos+Bandeirantes,+66+-+Cambuí,+Campinas+-+SP,+13024-010"
+                target="_blank" rel="noopener noreferrer"
+                class="block h-64 rounded-xl overflow-hidden bg-slate-800 relative group">
+                <div class="absolute inset-0 bg-cover bg-center grayscale group-hover:grayscale-0 transition-all duration-500"
+                    data-alt="Simplified map showing restaurant location" data-location="São Paulo"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBAEf_mcLQFJkOHj1AR-5hvHf3PTP5PVXGkv3LPk0hnvT9v_Hm2QAQoymiI4hGNuhwEJlx0sNvDg9Ahvj7Nz40Vulb3hsWcfyabW4v3YITZnRGU8VFzygwYNXqNzjgH2gDHQ54KfdbJbRro9Hh-F6NnxbX6Q1hRVjvxcra_4P5GI7sFutN1R-tGSmlYeyjppthoJrq7SsNnzNdpW7Dgl_H5T1wbaa6Badhj3arvDOf99k39eUOBcrwkODqu339I_f1Hq9nEEuJgr3s')">
+                </div>
+                <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                    <div
+                        class="bg-primary text-background-dark p-3 rounded-full shadow-2xl group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined fill-current text-3xl">location_on</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 mt-20 pt-10 border-t border-white/10 text-center">
+            <p class="text-xs tracking-widest uppercase">LUME 2026</p>
+        </div>
+    </footer>
+</body>
+
+</html>

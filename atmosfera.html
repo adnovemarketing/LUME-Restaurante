@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>LUME Atmosphere - O Espaço e a Luz</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c09e5d",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#1d1a15",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass-header {
+            backdrop-filter: blur(12px);
+            background-color: rgba(248, 247, 246, 0.8);
+        }
+
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 200px;
+            gap: 1.5rem;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light text-slate-900 font-display">
+    <header class="fixed top-0 left-0 right-0 z-50 glass-header border-b border-primary/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="text-primary">
+                    <svg class="w-8 h-8" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path clip-rule="evenodd"
+                            d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                            fill="currentColor" fill-rule="evenodd"></path>
+                    </svg>
+                </div>
+                <span class="text-2xl font-black tracking-tighter text-slate-900">LUME</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-semibold tracking-wide uppercase hover:text-primary transition-colors"
+                    href="atmosfera.html">Atmosfera</a>
+                <a class="text-sm font-semibold tracking-wide uppercase hover:text-primary transition-colors"
+                    href="menu.html">Menu</a>
+                <a class="text-sm font-semibold tracking-wide uppercase hover:text-primary transition-colors"
+                    href="#">Contato</a>
+            </nav>
+            <a href="reservas.html"
+                class="inline-block bg-primary hover:bg-primary/90 text-background-dark px-6 py-2.5 rounded-lg font-bold text-sm uppercase tracking-wider transition-all">
+                Reservar Mesa
+            </a>
+        </div>
+    </header>
+    <main class="pt-20">
+        <section class="relative h-[85vh] w-full overflow-hidden">
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat"
+                data-alt="Beautiful restaurant interior viewed through a large wooden pane window from a lush green patio"
+                style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)), url('assets/atmosfera_hero_bg.png')">
+            </div>
+            <div class="relative h-full flex flex-col items-center justify-center text-center px-4">
+                <h1 class="text-white text-5xl md:text-8xl font-black mb-6 tracking-tight">O Espaço e a Luz</h1>
+                <p class="text-white/90 text-lg md:text-xl max-w-2xl font-light leading-relaxed">
+                    Uma coreografia entre arquitetura brutalista e iluminação cênica, desenhada para elevar cada
+                    sentido.
+                </p>
+                <div class="mt-10 animate-bounce">
+                    <span class="material-symbols-outlined text-white text-4xl">keyboard_double_arrow_down</span>
+                </div>
+            </div>
+        </section>
+        <section class="max-w-7xl mx-auto py-24 px-6">
+            <div class="mb-16">
+                <h2 class="text-primary text-sm font-bold uppercase tracking-widest mb-4">Galeria Imersiva</h2>
+                <h3 class="text-4xl md:text-5xl font-black text-slate-900">Os Detalhes</h3>
+            </div>
+            <div class="masonry-grid">
+                <div class="row-span-2 col-span-2 rounded-xl overflow-hidden group">
+                    <img alt=""
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Detalhe de preparo" src="atmosfera-1.jpg" />
+                </div>
+                <div class="row-span-3 col-span-1 rounded-xl overflow-hidden group">
+                    <img alt=""
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Equipe sorrindo" src="atmosfera-2.jpg" />
+                </div>
+                <div class="row-span-2 col-span-1 rounded-xl overflow-hidden group">
+                    <img alt=""
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        data-alt="DJ e atmosfera musical" src="atmosfera-3.jpg" />
+                </div>
+                <div class="row-span-2 col-span-1 rounded-xl overflow-hidden group">
+                    <img alt=""
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Atmosfera da mesa externa" src="atmosfera-4.jpg" />
+                </div>
+                <div class="row-span-1 col-span-2 rounded-xl overflow-hidden group">
+                    <img alt=""
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Vista externa" src="atmosfera-5.jpg" />
+                </div>
+            </div>
+        </section>
+        <section class="bg-background-dark text-slate-100 py-32">
+            <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-16">
+                <div class="flex-1 space-y-8">
+                    <h2 class="text-primary text-sm font-bold uppercase tracking-widest">Experiência</h2>
+                    <h3 class="text-5xl md:text-6xl font-black leading-tight">Quarta da Rolha Livre</h3>
+                    <p class="text-slate-400 text-lg leading-relaxed max-w-xl">
+                        Toda quarta-feira, no almoço e no jantar, a rolha livre no LUME. Traga a sua garrafa de vinho
+                        favorita e vem brindar com uma boa companhia.
+                    </p>
+                    <a href="reservas.html"
+                        class="inline-block border border-primary text-primary hover:bg-primary hover:text-background-dark px-10 py-4 rounded-lg font-bold transition-all mt-6">
+                        Reservar Mesa
+                    </a>
+                </div>
+                <div
+                    class="flex-1 w-full h-[500px] rounded-xl overflow-hidden shadow-2xl bg-[#F8F1EB] flex items-center justify-center">
+                    <img alt="Ilustração Quarta da Rolha Livre" class="w-full h-full object-contain"
+                        src="assets/rolha_livre.jpg" />
+                </div>
+            </div>
+        </section>
+
+        <section class="py-32 text-center bg-background-light">
+            <div class="max-w-4xl mx-auto px-6">
+                <span class="material-symbols-outlined text-primary text-6xl mb-8">restaurant</span>
+                <h2 class="text-4xl md:text-5xl font-black text-slate-900 mb-8">Pronto para a Experiência?</h2>
+                <p class="text-slate-600 text-xl mb-12 font-light">
+                    As mesas para o jantar são altamente disputadas. Recomendamos reservar com antecedência mínima de 48
+                    horas.
+                </p>
+                <a href="reservas.html"
+                    class="inline-block bg-primary text-background-dark text-xl font-bold px-16 py-6 rounded-xl hover:scale-105 transition-transform shadow-xl shadow-primary/20">
+                    Reservar Mesa Agora
+                </a>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-background-dark text-slate-400 py-20 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2 space-y-6">
+                <div class="flex items-center gap-3 text-white">
+                    <div class="text-primary">
+                        <svg class="w-8 h-8" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd"
+                                d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                                fill="currentColor" fill-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <span class="text-2xl font-black tracking-tighter">LUME</span>
+                </div>
+                <p class="max-w-xs leading-relaxed">
+                    Alta gastronomia, arquitetura e iluminação em perfeita harmonia. Uma jornada sensorial no coração da
+                    cidade.
+                </p>
+            </div>
+            <div class="col-span-1 space-y-6">
+                <h4 class="text-white font-bold uppercase tracking-widest text-sm">Contato</h4>
+                <ul class="space-y-3">
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-sm">call</span>
+                        <span>(19) 3579-5125</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary text-sm">mail</span>
+                        <span><a href="mailto:Reservas@lumerestaurante.com.br"
+                                class="hover:text-primary transition-colors hover:underline">Reservas@lumerestaurante.com.br</a></span>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-span-1 space-y-6">
+                <h4 class="text-white font-bold uppercase tracking-widest text-sm">Localização</h4>
+                <div class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-primary text-sm">location_on</span>
+                    <span>R. dos Bandeirantes, 66 - Cambuí<br />Campinas - SP, 13024-010</span>
+                </div>
+                <div class="pt-4">
+                    <a href="https://maps.google.com/?q=R.+dos+Bandeirantes,+66+-+Cambuí,+Campinas+-+SP,+13024-010"
+                        target="_blank" rel="noopener noreferrer" class="block">
+                        <img class="rounded-lg opacity-50 grayscale hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer h-32 w-full object-cover"
+                            data-alt="Stylized minimalist map of Sao Paulo area" data-location="Sao Paulo"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFIHdc_o71Fu5nFxa5w58gIjy5avC_lQVBIfDjEswvPg_oqXo7hN3XYhxhzq5fzHnfoCr8IcCnrxt5cwvFBNImT8uG7pRvJ9O52blzX47DJaCKUOZgaAEyy1qqezchENZ85aHKaV2vZPPyOmogQ3kzKaWkO8qvPxUGO61Q0RCliboyFYTJc-L7g-0Me2oPz2qIbzWTV3MmTxkW1gIY5saPE0RU-Khgbb10hPZbfRDjiMFIo0dqEMxENRi2ZBQ6JvJZgg6MVNVmlAQ" />
+                    </a>
+                </div>
+            </div>
+            <div class="col-span-1 space-y-6">
+                <div class="mb-8">
+                    <h4 class="text-white font-bold uppercase tracking-widest text-sm mb-4">Horários</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex justify-between border-b border-white/5 pb-2">
+                            <span>Terça a Quinta</span><span>12h–15h / 19h–22h</span>
+                        </li>
+                        <li class="flex justify-between border-b border-white/5 pb-2">
+                            <span>Sexta e Sábado</span><span>12h–15h / 19h–23h</span>
+                        </li>
+                        <li class="flex justify-between border-b border-white/5 pb-2">
+                            <span>Domingo</span><span>12h–15h30</span>
+                        </li>
+                        <li class="pt-1 text-slate-500 italic text-xs">Almoço Executivo: Terça a sexta, das 12h às 15h.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto mt-20 pt-8 border-t border-white/10 flex justify-between items-center text-xs uppercase tracking-widest">
+            <p>LUME 2026</p>
+            <div class="flex gap-6">
+                <a class="hover:text-primary transition-colors text-slate-400"
+                    href="https://www.instagram.com/lume_restaurante/" target="_blank">Instagram</a>
+                <a class="hover:text-primary transition-colors text-slate-400"
+                    href="https://www.facebook.com/lumerestaurante/" target="_blank">Facebook</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

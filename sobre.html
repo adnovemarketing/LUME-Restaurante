@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c09e5d",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#1d1a15",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass-header {
+            background: rgba(248, 247, 246, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-300">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-header border-b border-primary/10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="text-primary">
+                    <svg class="w-8 h-8" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path clip-rule="evenodd"
+                            d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                            fill="currentColor" fill-rule="evenodd"></path>
+                    </svg>
+                </div>
+                <span class="text-2xl font-black tracking-tighter text-slate-900 dark:text-white uppercase">Lume</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+                    href="menu.html">Menu</a>
+                <a class="text-sm font-bold text-primary transition-colors uppercase tracking-widest border-b-2 border-primary"
+                    href="sobre.html">Sobre</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+                    href="atmosfera.html">Atmosfera</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors uppercase tracking-widest"
+                    href="reservas.html">Reservas</a>
+            </nav>
+            <a href="reservas.html"
+                class="inline-block text-center bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all uppercase tracking-widest shadow-lg shadow-primary/20">
+                Reservar Mesa
+                </button>
+        </div>
+    </header>
+    <main class="pt-20">
+        <!-- Gold Background Section -->
+        <div class="bg-[#c09e5d] w-full text-[#1d1a15]">
+            <!-- Hero Section -->
+            <section class="max-w-7xl mx-auto px-6 lg:px-12 py-16 md:py-24">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
+                    <div class="order-2 md:order-1 text-center md:text-left">
+                        <h1
+                            class="text-6xl md:text-8xl lg:text-9xl font-black mb-6 leading-none tracking-tighter uppercase text-[#1d1a15]">
+                            LUME
+                        </h1>
+                        <p
+                            class="text-xs md:text-sm lg:text-base font-bold leading-relaxed tracking-wider uppercase opacity-80 text-[#1d1a15] max-w-sm mx-auto md:mx-0">
+                            Uma jornada poética pela culinária contemporânea brasileira, onde a tradição ancestral
+                            encontra a inovação técnica no calor das brasas.
+                        </p>
+                    </div>
+                    <div class="order-1 md:order-2">
+                        <div
+                            class="relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-2xl w-full max-w-lg mx-auto md:max-w-none">
+                            <img alt="Chef executivo trabalhando na cozinha"
+                                class="w-full h-full object-cover relative z-10"
+                                data-alt="Professional executive chef in a modern kitchen setting"
+                                src="sobre-hero.jpeg" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Philosophy Section -->
+            <section class="max-w-5xl mx-auto px-6 py-16 md:py-32 text-center">
+                <h2
+                    class="text-4xl md:text-6xl lg:text-7xl font-black leading-tight uppercase tracking-tighter text-[#1d1a15]">
+                    Celebrar o Brasil<br />
+                    através do fogo e do<br />
+                    tempo.
+                </h2>
+            </section>
+
+            <!-- The Space Section -->
+            <section class="w-full pb-16 md:pb-24 px-6 md:px-12 max-w-[100rem] mx-auto">
+                <div class="relative w-full aspect-square md:aspect-[21/9] lg:h-[600px] overflow-hidden shadow-2xl">
+                    <img alt="Interior do restaurante LUME" class="w-full h-full object-cover"
+                        data-alt="Modern high-end restaurant interior with warm lighting"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3DJ5t-moTDl2u8K0V5aHYxu2pvoRtceKvV6uZDYO4n6ejeId_CwDidu9TK5TzdF1dCxH2EqfsDBHHx1Z6VZKB8AyDsoN92-8_BiLPtx33t8j-2QnYRNhFwCCmFoeBahNlSdxULHWUMW93CB5FqaJjTJzowKOwbqshJmEgnqNPynm5wjGWvEU7AY5i3c9zLmZRJGbtUImHW5OHR0lVcyFedtLjwd66HML1Zu3Oix8kGJ-cqbotVcnTAb--cNLmgpfJZXl4OCB-iAM" />
+                    <div
+                        class="absolute inset-y-0 right-0 w-full md:w-[65%] flex items-center justify-center p-6 md:p-12">
+                        <div class="text-center px-6 w-full">
+                            <h2
+                                class="text-4xl md:text-6xl lg:text-7xl font-black leading-tight uppercase tracking-tighter text-[#1d1a15] mb-8">
+                                Onde a luz encontra o design
+                            </h2>
+                            <a href="atmosfera.html"
+                                class="inline-block bg-black/50 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-full font-bold text-sm md:text-base uppercase tracking-widest hover:bg-white hover:text-[#1d1a15] transition-all">
+                                Explorar Ambiente
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- CTA Section -->
+        <section class="bg-background-light pt-20 pb-24 px-4 md:px-12 text-center relative w-full">
+            <div class="max-w-[16rem] md:max-w-xl mx-auto -mt-6 rounded-full h-3 bg-[#d4b986] opacity-70 mb-2"></div>
+            <div class="max-w-[90vw] md:max-w-4xl mx-auto relative z-10">
+                <div
+                    class="bg-[#c09e5d] rounded-2xl py-12 px-6 md:py-20 md:px-24 shadow-[0_20px_50px_rgba(0,0,0,0.15)] relative w-full">
+                    <h2
+                        class="text-2xl md:text-5xl font-black mb-6 uppercase text-[#1d1a15] tracking-widest leading-tight">
+                        Prepare-se para uma<br />experiência<br />inesquecível.</h2>
+                    <p
+                        class="text-xs md:text-sm font-bold mb-10 uppercase text-[#302a20] max-w-sm md:max-w-md mx-auto tracking-widest leading-relaxed">
+                        Garanta seu lugar em nossa mesa e deixe-se envolver pela essência do LUME.</p>
+                    <a href="reservas.html"
+                        class="inline-block bg-[#b39050] border-2 border-[rgba(255,255,255,0.4)] hover:bg-[#1d1a15] hover:border-[#1d1a15] text-white px-8 py-4 md:px-12 md:py-5 rounded-full text-sm md:text-base font-bold transition-all uppercase tracking-[0.2em] shadow-xl">
+                        Reservar Mesa Agora
+                    </a>
+                </div>
+            </div>
+            <div class="max-w-[16rem] md:max-w-xl mx-auto mt-2 rounded-full h-3 bg-[#a88647] opacity-70"></div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-background-dark text-slate-400 py-20 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8">
+                <div class="md:col-span-1">
+                    <div class="flex items-center gap-3 text-white mb-8">
+                        <svg class="w-6 h-6 text-primary" fill="none" viewbox="0 0 48 48"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path clip-rule="evenodd"
+                                d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                                fill="currentColor" fill-rule="evenodd"></path>
+                        </svg>
+                        <span class="text-xl font-black tracking-tighter uppercase">Lume</span>
+                    </div>
+                    <p class="text-sm leading-relaxed">
+                        Culinária contemporânea brasileira focada no ingrediente e no tempo. Uma homenagem ao fogo e à
+                        nossa terra.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-widest text-sm mb-6">Horários</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li>Terça a Quinta:<br />12h-15h / 19h-22h</li>
+                        <li>Sexta e Sábado:<br />12h-15h / 19h-23h</li>
+                        <li>Domingo:<br />12h-15h30</li>
+                        <li class="text-slate-500 italic">Almoço Exec.: 3ª a 6ª, 12h-15h</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-widest text-sm mb-6">Contato</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-center gap-2">
+                            <span class="material-symbols-outlined text-primary text-lg">call</span>
+                            (19) 3579-5125
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="material-symbols-outlined text-primary text-lg">mail</span>
+                            Reservas@lumerestaurante.com.br
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-primary text-lg">pin_drop</span>
+                            <span class="leading-tight">R. dos Bandeirantes, 66 - Cambuí<br />Campinas - SP</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-widest text-sm mb-6">Siga-nos</h4>
+                    <div class="flex flex-col gap-3 text-sm">
+                        <a class="hover:text-primary transition-colors"
+                            href="https://www.instagram.com/lume_restaurante/" target="_blank">Instagram</a>
+                        <a class="hover:text-primary transition-colors" href="https://www.facebook.com/lumerestaurante/"
+                            target="_blank">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs">
+                <p>LUME 2026</p>
+                <div class="flex gap-6">
+                    <a class="hover:text-white" href="#">Privacidade</a>
+                    <a class="hover:text-white" href="#">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
