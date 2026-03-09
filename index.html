@@ -66,11 +66,20 @@
                     <a class="text-sm font-medium hover:text-primary transition-colors"
                         href="reservas.html">Reservas</a>
                 </nav>
-                <div class="flex items-center gap-4">
+                <div class="flex items-center gap-2 sm:gap-4">
                     <a href="reservas.html"
-                        class="inline-block text-center bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all uppercase tracking-widest shadow-lg shadow-primary/20">
-                        Reservar Mesa
+                        class="inline-block text-center bg-primary hover:bg-primary/90 text-white px-3 py-2 sm:px-6 sm:py-2.5 rounded-lg text-[10px] sm:text-sm font-bold transition-all uppercase tracking-widest shadow-lg shadow-primary/20">
+                        Reservar
                     </a>
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-open"
+                        class="text-slate-900 dark:text-slate-100 md:hidden p-1 sm:p-2 focus:outline-none flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                        </svg>
+                    </button>
                 </div>
             </div>
         </header>
@@ -310,6 +319,71 @@
             </div>
         </footer>
     </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-[100] bg-background-light dark:bg-background-dark transform translate-x-full transition-transform duration-300 md:hidden">
+        <div class="flex flex-col h-full p-8">
+            <div class="flex items-center justify-between mb-12">
+                <div class="flex items-center gap-3">
+                    <div class="text-primary">
+                        <span class="material-symbols-outlined text-3xl">flare</span>
+                    </div>
+                    <h2 class="text-xl font-black tracking-tighter text-slate-900 dark:text-slate-100">LUME</h2>
+                </div>
+                <button id="mobile-menu-close"
+                    class="text-slate-900 dark:text-slate-100 p-2 focus:outline-none flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="w-8 h-8">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <nav class="flex flex-col gap-8">
+                <a class="text-2xl font-bold hover:text-primary transition-colors border-b border-primary/10 pb-4"
+                    href="index.html">Início</a>
+                <a class="text-2xl font-bold hover:text-primary transition-colors border-b border-primary/10 pb-4"
+                    href="menu.html">Menu</a>
+                <a class="text-2xl font-bold hover:text-primary transition-colors border-b border-primary/10 pb-4"
+                    href="sobre.html">Sobre</a>
+                <a class="text-2xl font-bold hover:text-primary transition-colors border-b border-primary/10 pb-4"
+                    href="atmosfera.html">Atmosfera</a>
+                <a class="text-2xl font-bold hover:text-primary transition-colors border-b border-primary/10 pb-4"
+                    href="reservas.html">Reservas</a>
+            </nav>
+            <div class="mt-auto">
+                <a href="reservas.html"
+                    class="block w-full text-center bg-primary text-white py-4 rounded-xl text-lg font-bold transition-all uppercase tracking-widest shadow-lg shadow-primary/20">
+                    Reservar Mesa
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const openBtn = document.getElementById('mobile-menu-open');
+        const closeBtn = document.getElementById('mobile-menu-close');
+        const menu = document.getElementById('mobile-menu');
+
+        openBtn.addEventListener('click', () => {
+            menu.classList.remove('translate-x-full');
+            document.body.style.overflow = 'hidden';
+        });
+
+        closeBtn.addEventListener('click', () => {
+            menu.classList.add('translate-x-full');
+            document.body.style.overflow = '';
+        });
+
+        // Close menu on link click
+        const links = menu.querySelectorAll('nav a');
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('translate-x-full');
+                document.body.style.overflow = '';
+            });
+        });
+    </script>
 </body>
 
 </html>
